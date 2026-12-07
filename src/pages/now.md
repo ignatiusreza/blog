@@ -5,7 +5,7 @@ description: What I'm doing now
 tags:
 ---
 
-_Last updated: November 2026._
+_Last updated: December 2026._
 
 ### Wrapping up seven years on Laboperator
 
@@ -15,13 +15,11 @@ I joined that team at Labforward, stayed with it through Xavo, and ended up as C
 
 I'm still not a scientist, and I still find it exciting that something I helped build might sit somewhere in the path of a discovery.
 
-### Figuring out what's next
+### Next: CTO at ByteWall
 
-I genuinely don't know yet, and I'm giving myself room to not know for a bit.
+I'm joining [ByteWall](https://www.gobytewall.de/), a GovTech software house, as CTO. We're building structured intelligence for mission-critical government systems: software that public services can rely on when the stakes are high.
 
-What I do know is which part of the work I keep coming back to: sitting where people and technology meet. Listening to the people who use what I build, digging past the first description of a problem to the one that's really there, and finding the solution that doesn't just fix it but lets them do more than before. Everything else I've enjoyed — the systems, the data, the security, the code itself — has been in service of that.
-
-So I'm looking, slowly and with a fairly open mind. If you're working on something where that sounds useful, I'd like to hear about it — [LinkedIn](https://id.linkedin.com/in/ignatiusreza) is the easiest way to reach me.
+It's a new domain for me, but the part of the work I keep coming back to hasn't changed: sitting where people and technology meet. Listening to the people who use what I build, digging past the first description of a problem to the one that's really there, and finding the solution that doesn't just fix it but lets them do more than before. Few places need that more than the systems a government runs on.
 
 ### Building with agentic coding tools
 
