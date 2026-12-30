@@ -27,7 +27,7 @@ The pattern is easy to summarise. The price was wrong, the timing was wrong, and
 
 Ada Lovelace saw it coming before any of them. In 1843, three years before the railway frenzy peaked, she published her notes on Charles Babbage's Analytical Engine, a general-purpose computer that was designed but never built. In among the mathematics, she stopped to warn her readers about hype:
 
-> In considering any new subject, there is frequently a tendency, first, to _overrate_ what we find to be already interesting or remarkable; and, secondly, by a sort of natural reaction, to _undervalue_ the true state of the case…
+> In considering any new subject, there is frequently a tendency, first, to overrate what we find to be already interesting or remarkable; and, secondly, by a sort of natural reaction, to undervalue the true state of the case, when we do discover that our notions have surpassed those that were really tenable.
 
 We're somewhere in the first half of that sentence. The second half is what a burst feels like, and it's just as wrong. She had it right on both counts: the engine couldn't do everything people might imagine, and it was still one of the most important ideas of her century.
 
