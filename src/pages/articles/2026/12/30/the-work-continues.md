@@ -49,6 +49,8 @@ Dorothy Vaughan led a group of them at Langley, the aeronautics laboratory that 
 
 Katherine Johnson had worked in that same group. In 1962, before John Glenn's flight around the Earth, the orbital equations had been programmed into an electronic computer. Glenn wanted Johnson to run the same numbers by hand first. If she said they were good, he was ready to go.
 
+If this sounds familiar, you may have seen _Hidden Figures_, the 2016 film based on Margot Lee Shetterly's book. It took more than fifty years for most of us to learn their names.
+
 The job title disappeared. Nobody gets hired as a computer today. But look at what those two women were actually doing: one made sure the people around her weren't left behind, and the other made sure the answer was right, because somebody's life was riding on it. Neither of those went away with the slide rule.
 
 ### Titles Are Temporary
