@@ -25,6 +25,12 @@ AI has its own version, more than once. At the field's annual conference in 1984
 
 The pattern is easy to summarise. The price was wrong, the timing was wrong, and the thing itself was useful.
 
+Ada Lovelace saw it coming before any of them. In 1843, three years before the railway frenzy peaked, she published her notes on Charles Babbage's Analytical Engine, a general-purpose computer that was designed but never built. In among the mathematics, she stopped to warn her readers about hype:
+
+> In considering any new subject, there is frequently a tendency, first, to _overrate_ what we find to be already interesting or remarkable; and, secondly, by a sort of natural reaction, to _undervalue_ the true state of the case…
+
+We're somewhere in the first half of that sentence. The second half is what a burst feels like, and it's just as wrong. She had it right on both counts: the engine couldn't do everything people might imagine, and it was still one of the most important ideas of her century.
+
 ### What This One Might Leave Behind
 
 I don't want to lean on the comparison too comfortably. A railway cutting is still there after a hundred and fifty years, and fibre in the ground will wait patiently for someone to light it. A data centre full of GPUs ages a lot faster than that. People are arguing right now about whether those chips stay useful for three years or six, and either way it isn't a century.
@@ -77,6 +83,6 @@ These values are also fairly practical advice for getting through a crash. When 
 
 So I'm not waiting for the burst, and I'm not rooting for it. I'll use the tools while they're good and try not to build anything that only makes sense while they're cheap. If my favourite one shuts down, I'll be annoyed for a week and then find another way to do the job.
 
-Some Monday, probably not a convenient one, the headlines will say it's over. There will be a round of people explaining that they saw it coming, and another round explaining that it was all worthless from the start. And somewhere a clerk will open a form that doesn't work, with a queue of people waiting on the other side of the desk.
+Some Monday, probably not a convenient one, the headlines will say it's over. There will be a round of people explaining that they saw it coming, and another round explaining that it was all worthless from the start, which is Lovelace's second tendency arriving on schedule. And somewhere a clerk will open a form that doesn't work, with a queue of people waiting on the other side of the desk.
 
 That form will need fixing. I'd like to be one of the people who fixes it.
