@@ -65,9 +65,11 @@ It would be a mistake to tie your sense of worth to any particular arrangement o
 
 ### What Stays
 
-When I strip out everything that has changed, or is about to, a few things are left. I'd have given roughly the same list ten years ago, and I expect to give it again ten years from now.
+When I strip out everything that has changed, or is about to, what's left is the reason I do this at all: to build something useful, that solves a real problem for the people who have it. I called that [technology for the people](/articles/technology-for-the-people) a few months ago. It was true before any of these tools existed, and no crash is going to make it less true.
 
-**Care about the person on the other end.** Somebody is going to use this, often because [they have no choice](/articles/technology-for-the-people). Whether it treats them well depends on whether anyone building it was thinking about them.
+The rest follows from that. If the point is to be useful to people, a few things come with it, whatever the job is called that year.
+
+**Care about the person on the other end.** Somebody is going to use this, often because they have no choice. Whether it treats them well depends on whether anyone building it was thinking about them.
 
 **Tell the truth about what it does.** Say what works, what doesn't, and what you haven't checked. This gets harder in a boom, when every demo is a revolution and "we don't know yet" sounds like weakness. It's also why people will still believe you afterwards.
 
@@ -87,4 +89,4 @@ So I'm not waiting for the burst, and I'm not rooting for it. I'll use the tools
 
 Some Monday, probably not a convenient one, the headlines will say it's over. There will be a round of people explaining that they saw it coming, and another round explaining that it was all worthless from the start, which is Lovelace's second tendency arriving on schedule. And somewhere a clerk will open a form that doesn't work, with a queue of people waiting on the other side of the desk.
 
-That form will need fixing. I'd like to be one of the people who fixes it.
+That form will need fixing. I'd like to be one of the people who fix it.
